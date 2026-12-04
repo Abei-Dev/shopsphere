@@ -1,0 +1,41 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #172033;
+    color: white;
+    padding: 20px 40px;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+span {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a.active {
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
